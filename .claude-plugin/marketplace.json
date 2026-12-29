@@ -1,0 +1,15 @@
+{
+  "name": "wtk-ui",
+  "description": "Marketplace for the WTK UI plugin",
+  "owner": {
+    "name": "Albert Arakelyan"
+  },
+  "plugins": [
+    {
+      "name": "wtk-ui",
+      "description": "Copies the GTK-inspired WTK UI kit into your React project",
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}

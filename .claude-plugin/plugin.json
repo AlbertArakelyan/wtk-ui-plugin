@@ -1,0 +1,11 @@
+{
+  "name": "wtk-ui",
+  "version": "0.1.0",
+  "description": "Copies WTK UI, a GTK-inspired UI kit, into your React project: the components, the CSS files and the Tailwind config. The files are yours to change.",
+  "author": {
+    "name": "Albert Arakelyan"
+  },
+  "homepage": "https://wtk.albertarakelyan.com",
+  "license": "MIT",
+  "keywords": ["ui-kit", "design-system", "react", "tailwind", "gtk-inspired"]
+}
